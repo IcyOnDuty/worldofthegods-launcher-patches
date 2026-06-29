@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "patch-C.mpq",
+      "url": "https://github.com/YOUR_USERNAME/YOUR_REPO/releases/download/v1.0.0/patch-C.mpq",
+      "size": 0,
+      "hash": ""
+    },
+    {
+      "name": "patch-F.mpq",
+      "url": "https://github.com/YOUR_USERNAME/YOUR_REPO/releases/download/v1.0.0/patch-F.mpq",
+      "size": 0,
+      "hash": ""
+    },
+    {
+      "name": "patch-Q.mpq",
+      "url": "https://github.com/YOUR_USERNAME/YOUR_REPO/releases/download/v1.0.0/patch-Q.mpq",
+      "size": 0,
+      "hash": ""
+    }
+  ]
+}
